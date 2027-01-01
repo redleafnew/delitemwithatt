@@ -1,6 +1,6 @@
 {
   "name": "delitemwithatt",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Delete item(s) with attachment(s)",
   "config": {
     "addonName": "Del Item With Attachment",
